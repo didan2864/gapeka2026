@@ -226,54 +226,54 @@ const RAW_STATION_DATABASE = {
 
     // #DATABASE_STASIUN_YOGYAKARTA
     YOGYAKARTA: `
-5	ARGO SEMERU	12.52.00	Surabayagubeng - Gambir	ARGO	BERHENTI
-6	ARGO SEMERU	12.46.00	Gambir - Surabayagubeng	ARGO	BERHENTI
-7	BIMA	22.56.00	Surabayagubeng - Gambir	ARGO	BERHENTI
-8	BIMA	23.22.00	Gambir - Surabayagubeng	ARGO	BERHENTI
-9	ARGO WILIS	12.17.00	Surabayagubeng - Bandung	ARGO	BERHENTI
-10	ARGO WILIS	13.47.00	Bandung - Surabayagubeng	ARGO	BERHENTI
-11	TURANGGA	23.44.00	Surabayagubeng - Bandung	ARGO	BERHENTI
-12	TURANGGA	23.56.00	Bandung - Surabayagubeng	ARGO	BERHENTI
-13	ARGO LAWU	09.05.00	Solobalapan - Gambir	ARGO	BERHENTI
-14	ARGO LAWU	02.48.00	Gambir - Solobalapan	ARGO	BERHENTI
-15	ARGO DWIPANGGA	21.10.00	Solobalapan - Gambir	ARGO	BERHENTI
-16	ARGO DWIPANGGA	14.35.00	Gambir - Solobalapan	ARGO	BERHENTI
+5	ARGO SEMERU	12.52.00 - 12.57.00	Surabayagubeng - Gambir	ARGO	BERHENTI
+6	ARGO SEMERU	12.46.00 - 12.51.00	Gambir - Surabayagubeng	ARGO	BERHENTI
+7	BIMA	22.56.00 - 23.01.00	Surabayagubeng - Gambir	ARGO	BERHENTI
+8	BIMA	23.22.00 - 23.27.00	Gambir - Surabayagubeng	ARGO	BERHENTI
+9	ARGO WILIS	12.17.00 - 12.20.00	Surabayagubeng - Bandung	ARGO	BERHENTI
+10	ARGO WILIS	13.47.00 - 13.52.00	Bandung - Surabayagubeng	ARGO	BERHENTI
+11	TURANGGA	23.44.00 - 23.49.00	Surabayagubeng - Bandung	ARGO	BERHENTI
+12	TURANGGA	23.56.00 - 00.01.00	Bandung - Surabayagubeng	ARGO	BERHENTI
+13	ARGO LAWU	09.05.00 - 09.10.00	Solobalapan - Gambir	ARGO	BERHENTI
+14	ARGO LAWU	02.48.00 - 02.53.00	Gambir - Solobalapan	ARGO	BERHENTI
+15	ARGO DWIPANGGA	21.10.00 - 21.15.00	Solobalapan - Gambir	ARGO	BERHENTI
+16	ARGO DWIPANGGA	14.35.00 - 14.40.00	Gambir - Solobalapan	ARGO	BERHENTI
 29	TAKSAKA	08.45.00	Yogyakarta - Gambir	ARGO	START
 30	TAKSAKA	19.21.00	Gambir - Yogyakarta	ARGO	TERMINUS
 31	TAKSAKA	21.40.00	Yogyakarta - Gambir	ARGO	START
 32	TAKSAKA	13.16.00	Gambir - Yogyakarta	ARGO	TERMINUS
 33	TAKSAKA	15.40.00	Yogyakarta - Gambir	ARGO	START
 34	TAKSAKA	04.22.00	Gambir - Yogyakarta	ARGO	TERMINUS
-49	GAJAYANA	20.37.00	Malang - Gambir	EKSEKUTIF	BERHENTI
-50	GAJAYANA	01.48.00	Gambir - Malang	EKSEKUTIF	BERHENTI
-59	MANAHAN	10.55.00	Solobalapan - Gambir	EKSEKUTIF	BERHENTI
-60	MANAHAN	17.31.00	Gambir - Solobalapan	EKSEKUTIF	BERHENTI
-61	MANAHAN	23.21.00	Solobalapan - Gambir	EKSEKUTIF	BERHENTI
-62	MANAHAN	05.40.00	Gambir - Solobalapan	EKSEKUTIF	BERHENTI
-75F	BOROBUDUR	06.15.00	Lempuyangan - Gambir	EKSEKUTIF	BERHENTI
-76F	BOROBUDUR	00.26.00	Gambir - Lempuyangan	EKSEKUTIF	BERHENTI
-77F	BOROBUDUR	16.25.00	Lempuyangan - Gambir	EKSEKUTIF	BERHENTI
-78F	BOROBUDUR	12.32.00	Gambir - Lempuyangan	EKSEKUTIF	BERHENTI
-79F	GAJAYANA FAKULTATIF	01.34.00	Malang - Gambir	EKSEKUTIF	BERHENTI
-80F	GAJAYANA FAKULTATIF	07.28.00	Gambir - Malang	EKSEKUTIF	BERHENTI
+49	GAJAYANA	20.37.00 - 20.42.00	Malang - Gambir	EKSEKUTIF	BERHENTI
+50	GAJAYANA	01.48.00 - 01.53.00	Gambir - Malang	EKSEKUTIF	BERHENTI
+59	MANAHAN	10.55.00 - 11.00.00	Solobalapan - Gambir	EKSEKUTIF	BERHENTI
+60	MANAHAN	17.31.00 - 17.36.00	Gambir - Solobalapan	EKSEKUTIF	BERHENTI
+61	MANAHAN	23.21.00 - 23.26.00	Solobalapan - Gambir	EKSEKUTIF	BERHENTI
+62	MANAHAN	05.40.00 - 05.45.00	Gambir - Solobalapan	EKSEKUTIF	BERHENTI
+75F	BOROBUDUR	06.15.00 - 06.20.00	Lempuyangan - Gambir	EKSEKUTIF	BERHENTI
+76F	BOROBUDUR	00.26.00 - 00.30.00	Gambir - Lempuyangan	EKSEKUTIF	BERHENTI
+77F	BOROBUDUR	16.25.00 - 16.30.00	Lempuyangan - Gambir	EKSEKUTIF	BERHENTI
+78F	BOROBUDUR	12.32.00 - 12.36.00	Gambir - Lempuyangan	EKSEKUTIF	BERHENTI
+79F	GAJAYANA FAKULTATIF	01.34.00 - 01.40.00	Malang - Gambir	EKSEKUTIF	BERHENTI
+80F	GAJAYANA FAKULTATIF	07.28.00 07.34.00	Gambir - Malang	EKSEKUTIF	BERHENTI
 279	PANDAWA	08.34.00	Semarang Tawang - Solobalapan - Yogyakarta	EKSEKUTIF	TERMINUS
 282	PANDAWA	10.50.00	Yogyakarta - Solobalapan - Semarang Tawang	EKSEKUTIF	START
 339	PANDAWA	17.22.00	Semarang Tawang - Solobalapan - Yogyakarta	EKSEKUTIF	TERMINUS
 342	PANDAWA	18.35.00	Yogyakarta - Solobalapan - Semarang Tawang	EKSEKUTIF	START
-82	SANGKURIANG	22.45.00	Bandung - Surabayagubeng - Ketapang	EKSEKUTIF EKONOMI	BERHENTI
-81	SANGKURIANG	00.56.00	Ketapang - Surabayagubeng - Bandung	EKSEKUTIF EKONOMI	BERHENTI
-85	MALABAR	22.31.00	Malang - Bandung	EKSEKUTIF EKONOMI	BERHENTI
-86	MALABAR	01.10.00	Bandung - Malang	EKSEKUTIF EKONOMI	BERHENTI
-87	MALABAR	11.14.00	Malang - Bandung	EKSEKUTIF EKONOMI	BERHENTI
-88	MALABAR	16.21.00	Bandung - Malang	EKSEKUTIF EKONOMI	BERHENTI
+82	SANGKURIANG	22.45.00 - 22.50.00	Bandung - Surabayagubeng - Ketapang	EKSEKUTIF EKONOMI	BERHENTI
+81	SANGKURIANG	00.56.00 - 01.11.00	Ketapang - Surabayagubeng - Bandung	EKSEKUTIF EKONOMI	BERHENTI
+85	MALABAR	22.31.00 - 22.36.00	Malang - Bandung	EKSEKUTIF EKONOMI	BERHENTI
+86	MALABAR	01.10.00 - 01.15.00	Bandung - Malang	EKSEKUTIF EKONOMI	BERHENTI
+87	MALABAR	11.14.00 - 11.19.00	Malang - Bandung	EKSEKUTIF EKONOMI	BERHENTI
+88	MALABAR	16.21.00 - 16.26.00	Bandung - Malang	EKSEKUTIF EKONOMI	BERHENTI
 89	GAYABARU SELATAN	10.27.00	Surabayagubeng - Pasarsenen	EKSEKUTIF EKONOMI	LANGSUNG
 90	GAYABARU SELATAN	18.52.00	Pasarsenen - Surabayagubeng	EKSEKUTIF EKONOMI	LANGSUNG
-95	MUTIARA SELATAN	21.58.00	Surabayagubeng - Bandung	EKSEKUTIF EKONOMI	BERHENTI
-96	MUTIARA SELATAN	03.10.00	Bandung - Surabayagubeng	EKSEKUTIF EKONOMI	BERHENTI
-105	LODAYA	07.56.00	Solobalapan - Bandung	EKSEKUTIF EKONOMI	BERHENTI
-106	LODAYA	13.07.00	Bandung - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
-107	LODAYA	20.06.00	Solobalapan - Bandung	EKSEKUTIF EKONOMI	BERHENTI
-108	LODAYA	02.04.00	Bandung - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
+95	MUTIARA SELATAN	21.58.00 - 22.03.00	Surabayagubeng - Bandung	EKSEKUTIF EKONOMI	BERHENTI
+96	MUTIARA SELATAN	03.10.00 - 03.15.00	Bandung - Surabayagubeng	EKSEKUTIF EKONOMI	BERHENTI
+105	LODAYA	07.56.00 - 08.00.00	Solobalapan - Bandung	EKSEKUTIF EKONOMI	BERHENTI
+106	LODAYA	13.07.00 - 13.12.00	Bandung - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
+107	LODAYA	20.06.00 - 20.10.00	Solobalapan - Bandung	EKSEKUTIF EKONOMI	BERHENTI
+108	LODAYA	02.04.00 - 02.09.00	Bandung - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
 109	SANCAKA	10.47.00	Surabayagubeng - Yogyakarta	EKSEKUTIF EKONOMI	TERMINUS
 110	SANCAKA	06.35.00	Yogyakarta - Surabayagubeng	EKSEKUTIF EKONOMI	START
 111	SANCAKA	15.07.00	Surabayagubeng - Yogyakarta	EKSEKUTIF EKONOMI	TERMINUS
@@ -282,39 +282,39 @@ const RAW_STATION_DATABASE = {
 114	SANCAKA	17.00.00	Yogyakarta - Surabayagubeng	EKSEKUTIF EKONOMI	START
 115F	SANCAKA	01.59.00	Surabayagubeng - Yogyakarta	EKSEKUTIF EKONOMI	TERMINUS
 116F	SANCAKA	22.15.00	Yogyakarta - Surabayagubeng	EKSEKUTIF EKONOMI	START
-125	BATAVIA	23.05.00	Solobalapan - Gambir	EKSEKUTIF EKONOMI	BERHENTI
-126	BATAVIA	17.04.00	Gambir - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
+125	BATAVIA	23.05.00 - 23.09.00	Solobalapan - Gambir	EKSEKUTIF EKONOMI	BERHENTI
+126	BATAVIA	17.04.00 - 17.09.00	Gambir - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
 149	SINGASARI	21.49.00	Blitar - Pasarsenen	EKSEKUTIF EKONOMI	LANGSUNG
 150	SINGASARI	05.31.00	Pasarsenen - Blitar	EKSEKUTIF EKONOMI	LANGSUNG
-169	RANGGAJATI	14.19.00	Jember - Surabayagubeng - Cirebon	EKSEKUTIF EKONOMI	BERHENTI
-170	RANGGAJATI	11.38.00	Cirebon - Surabayagubeng - Jember	EKSEKUTIF EKONOMI	BERHENTI
-172	WIJAYA KUSUMA	18.25.00	Cilacap - Surabayagubeng - Ketapang	EKSEKUTIF EKONOMI	BERHENTI
-171	WIJAYA KUSUMA	22.07.00	Ketapang - Surabayagubeng - Cilacap	EKSEKUTIF EKONOMI	BERHENTI
-175	BANGUNKARTA	11.41.00	Jombang - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
-176	BANGUNKARTA	20.19.00	Pasarsenen - Jombang	EKSEKUTIF EKONOMI	BERHENTI
-181	MADIUN JAYA	10.05.00	Madiun - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
-182	MADIUN JAYA	03.57.00	Pasarsenen - Jombang	EKSEKUTIF EKONOMI	BERHENTI
-183	SENJA UTAMA SLO	18.54.00	Solobalapan - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
-184	FAJAR UTAMA SLO	12.56.00	Pasarsenen - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
-185	MATARAM	11.29.00	Solobalapan - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
-186	MATARAM	05.16.00	Pasarsenen - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
-187	KERTANEGARA	14.42.00	Malang - Purwokerto	EKSEKUTIF EKONOMI	BERHENTI
-188	KERTANEGARA	21.19.00	Purwokerto - Malang	EKSEKUTIF EKONOMI	BERHENTI
-189	MALIOBORO	00.41.00	Malang - Purwokerto	EKSEKUTIF EKONOMI	BERHENTI
-190	MALIOBORO	10.30.00	Purwokerto - Malang	EKSEKUTIF EKONOMI	BERHENTI
-191	BOGOWONTO	08.55.00	Lempuyangan - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
-192	BOGOWONTO	01.32.00	Pasarsenen - Lempuyangan	EKSEKUTIF EKONOMI	BERHENTI
+169	RANGGAJATI	14.19.00 - 14.24.00	Jember - Surabayagubeng - Cirebon	EKSEKUTIF EKONOMI	BERHENTI
+170	RANGGAJATI	11.38.00 - 11.43.00	Cirebon - Surabayagubeng - Jember	EKSEKUTIF EKONOMI	BERHENTI
+172	WIJAYA KUSUMA	18.25.00 - 18.30.00	Cilacap - Surabayagubeng - Ketapang	EKSEKUTIF EKONOMI	BERHENTI
+171	WIJAYA KUSUMA	22.07.00 - 22.12.00	Ketapang - Surabayagubeng - Cilacap	EKSEKUTIF EKONOMI	BERHENTI
+175	BANGUNKARTA	11.41.00 - 11.46.00	Jombang - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
+176	BANGUNKARTA	20.19.00 - 20.24.00	Pasarsenen - Jombang	EKSEKUTIF EKONOMI	BERHENTI
+181	MADIUN JAYA	10.05.00 - 10.09.00	Madiun - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
+182	MADIUN JAYA	03.57.00 - 04.01.00	Pasarsenen - Jombang	EKSEKUTIF EKONOMI	BERHENTI
+183	SENJA UTAMA SLO	18.54.00 - 18.58.00	Solobalapan - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
+184	FAJAR UTAMA SLO	12.56.00 - 12.59.00	Pasarsenen - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
+185	MATARAM	11.29.00 - 11.33.00	Solobalapan - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
+186	MATARAM	05.16.00 - 05.21.00	Pasarsenen - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
+187	KERTANEGARA	14.42.00 - 14.47.00	Malang - Purwokerto	EKSEKUTIF EKONOMI	BERHENTI
+188	KERTANEGARA	21.19.00 - 21.24.00	Purwokerto - Malang	EKSEKUTIF EKONOMI	BERHENTI
+189	MALIOBORO	00.41.00 - 00.46.00	Malang - Purwokerto	EKSEKUTIF EKONOMI	BERHENTI
+190	MALIOBORO	10.30.00 - 10.35.00	Purwokerto - Malang	EKSEKUTIF EKONOMI	BERHENTI
+191	BOGOWONTO	08.55.00 - 08.58.00	Lempuyangan - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
+192	BOGOWONTO	01.32.00 - 01.36.00	Pasarsenen - Lempuyangan	EKSEKUTIF EKONOMI	BERHENTI
 193	GAJAHWONG	20.54.00	Lempuyangan - Pasarsenen	EKSEKUTIF EKONOMI	LANGSUNG
 194	GAJAHWONG	15.45.00	Pasarsenen - Lempuyangan	EKSEKUTIF EKONOMI	LANGSUNG
 195	SENJA UTAMA YK	17.50.00	Yogyakarta - Pasarsenen	EKSEKUTIF EKONOMI	START
 196	SENJA UTAMA YK	02.27.00	Pasarsenen - Yogyakarta	EKSEKUTIF EKONOMI	TERMINUS
 197	FAJAR UTAMA YK	07.00.00	Yogyakarta - Pasarsenen	EKSEKUTIF EKONOMI	START
 198	FAJAR UTAMA YK	15.13.00	Pasarsenen - Yogyakarta	EKSEKUTIF EKONOMI	TERMINUS
-217F	SANCAKA UTARA	12.29.00	Surabaya Pasarturi - Gambringan - Solobalapan - Cilacap	EKSEKUTIF BISNIS	BERHENTI
-218F	SANCAKA UTARA	20.06.00	Cilacap - Solobalapan - Gambringan - Surabaya Pasarturi	EKSEKUTIF BISNIS	BERHENTI
-234	JOGLOSEMARKERTO	15.03.00	Solobalapan - Tegal - Solobalapan - Semarang Tawang	EKSEKUTIF EKONOMI	BERHENTI
-239	JOGLOSEMARKERTO	07.16.00	Solobalapan - Tegal - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
-247	JOGLOSEMARKERTO	10.45.00	Yogyakarta - Cilacap	EKSEKUTIF EKONOMI	TERMINUS
+217F	SANCAKA UTARA	12.29.00 - 12.33.00	Surabaya Pasarturi - Gambringan - Solobalapan - Cilacap	EKSEKUTIF BISNIS	BERHENTI
+218F	SANCAKA UTARA	20.06.00 - 20.11.00	Cilacap - Solobalapan - Gambringan - Surabaya Pasarturi	EKSEKUTIF BISNIS	BERHENTI
+234	JOGLOSEMARKERTO	15.03.00 - 15.09.00	Solobalapan - Tegal - Solobalapan - Semarang Tawang	EKSEKUTIF EKONOMI	BERHENTI
+239	JOGLOSEMARKERTO	07.16.00 - 07.20.00	Solobalapan - Tegal - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
+247	JOGLOSEMARKERTO	10.45.00	Yogyakarta - Cilacap	EKSEKUTIF EKONOMI	START
 248	JOGLOSEMARKERTO	09.10.00	Cilacap - Yogyakarta	EKSEKUTIF EKONOMI	TERMINUS
 293	LOGAWA	18.14.00	Ketapang - Surabayagubeng - Purwokerto	EKSEKUTIF EKONOMI	LANGSUNG
 294	LOGAWA	09.00.00	Purwokerto - Surabayagubeng - Ketapang	EKSEKUTIF EKONOMI	LANGSUNG
@@ -478,8 +478,8 @@ const RAW_STATION_DATABASE = {
     86	MALABAR	01.18.00	Bandung - Malang	EKSEKUTIF EKONOMI	LANGSUNG
     87	MALABAR	11.10.00	Malang - Bandung	EKSEKUTIF EKONOMI	LANGSUNG
     88	MALABAR	16.29.00	Bandung - Malang	EKSEKUTIF EKONOMI	LANGSUNG
-    89	GAYABARU SELATAN	10.19.00	Surabayagubeng - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
-    90	GAYABARU SELATAN	18.56.00	Pasarsenen - Surabayagubeng	EKSEKUTIF EKONOMI	BERHENTI
+    89	GAYABARU SELATAN	10.19.00 - 10.24.00	Surabayagubeng - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
+    90	GAYABARU SELATAN	18.56.00 - 19.01.00	Pasarsenen - Surabayagubeng	EKSEKUTIF EKONOMI	BERHENTI
     95	MUTIARA SELATAN	21.54.00	Surabayagubeng - Bandung	EKSEKUTIF EKONOMI	LANGSUNG
     96	MUTIARA SELATAN	03.18.00	Bandung - Surabayagubeng	EKSEKUTIF EKONOMI	LANGSUNG
     105	LODAYA	07.52.00	Solobalapan - Bandung	EKSEKUTIF EKONOMI	LANGSUNG
@@ -496,8 +496,8 @@ const RAW_STATION_DATABASE = {
     116F	SANCAKA	22.18.00	Yogyakarta - Surabayagubeng	EKSEKUTIF EKONOMI	LANGSUNG
     125	BATAVIA	23.01.00	Solobalapan - Gambir	EKSEKUTIF EKONOMI	LANGSUNG
     126	BATAVIA	17.12.00	Gambir - Solobalapan	EKSEKUTIF EKONOMI	LANGSUNG
-    149	SINGASARI	21.40.00	Blitar - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
-    150	SINGASARI	05.35.00	Pasarsenen - Blitar	EKSEKUTIF EKONOMI	BERHENTI
+    149	SINGASARI	21.40.00 - 21.45.00	Blitar - Pasarsenen	EKSEKUTIF EKONOMI	BERHENTI
+    150	SINGASARI	05.35.00 - 05.55.00	Pasarsenen - Blitar	EKSEKUTIF EKONOMI	BERHENTI
     169	RANGGAJATI	14.16.00	Jember - Surabayagubeng - Cirebon	EKSEKUTIF EKONOMI	LANGSUNG
     170	RANGGAJATI	11.46.00	Cirebon - Surabayagubeng - Jember	EKSEKUTIF EKONOMI	LANGSUNG
     172	WIJAYA KUSUMA	18.33.00	Cilacap - Surabayagubeng - Ketapang	EKSEKUTIF EKONOMI	LANGSUNG
@@ -520,70 +520,70 @@ const RAW_STATION_DATABASE = {
     194	GAJAHWONG	15.49.00	Pasarsenen - Lempuyangan	EKSEKUTIF EKONOMI	TERMINUS
     217F	SANCAKA UTARA	12.25.00	Surabaya Pasarturi - Gambringan - Solobalapan - Cilacap	EKSEKUTIF BISNIS	LANGSUNG
     218F	SANCAKA UTARA	20.14.00	Cilacap - Solobalapan - Gambringan - Surabaya Pasarturi	EKSEKUTIF BISNIS	LANGSUNG
-    234	JOGLOSEMARKERTO	15.13.00	Solobalapan - Tegal - Solobalapan - Semarang Tawang	EKSEKUTIF EKONOMI	BERHENTI
-    239	JOGLOSEMARKERTO	07.07.00	Solobalapan - Tegal - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
-    293	LOGAWA	18.05.00	Ketapang - Surabayagubeng - Purwokerto	EKONOMI	BERHENTI
-    294	LOGAWA	09.04.00	Purwokerto - Surabayagubeng - Ketapang	EKONOMI	BERHENTI
-    289	JAYAKARTA	19.00.00	Surabayagubeng - Pasarsenen	EKONOMI	BERHENTI
-    290	JAYAKARTA	00.45.00	Pasarsenen - Surabayagubeng	EKONOMI	BERHENTI
-    297	JAKA TINGKIR	00.01.00	Solobalapan - Pasarsenen	EKONOMI	BERHENTI
-    298	JAKA TINGKIR	16.08.00	Pasarsenen - Solobalapan	EKONOMI	BERHENTI
+    234	JOGLOSEMARKERTO	15.13.00 - 15.18.00	Solobalapan - Tegal - Solobalapan - Semarang Tawang	EKSEKUTIF EKONOMI	BERHENTI
+    239	JOGLOSEMARKERTO	07.07.00 - 07.11.00	Solobalapan - Tegal - Solobalapan	EKSEKUTIF EKONOMI	BERHENTI
+    293	LOGAWA	18.05.00 - 18.10.00	Ketapang - Surabayagubeng - Purwokerto	EKONOMI	BERHENTI
+    294	LOGAWA	09.04.00 - 09.09.00	Purwokerto - Surabayagubeng - Ketapang	EKONOMI	BERHENTI
+    289	JAYAKARTA	19.00.00 - 19.05.00	Surabayagubeng - Pasarsenen	EKONOMI	BERHENTI
+    290	JAYAKARTA	00.45.00 - 00.50.00	Pasarsenen - Surabayagubeng	EKONOMI	BERHENTI
+    297	JAKA TINGKIR	00.01.00 - 00.05.00	Solobalapan - Pasarsenen	EKONOMI	BERHENTI
+    298	JAKA TINGKIR	16.08.00 - 16.12.00	Pasarsenen - Solobalapan	EKONOMI	BERHENTI
     299	PROGO	13.30.00	Lempuyangan - Pasarsenen	EKONOMI	START
     300	PROGO	07.24.00	Pasarsenen - Lempuyangan	EKONOMI	TERMINUS
-    307	KAHURIPAN	01.14.00	Blitar - Kiaracondong	EKONOMI	BERHENTI
-    308	KAHURIPAN	06.17.00	Kiaracondong - Blitar	EKONOMI	BERHENTI
-    309	PASUNDAN	09.43.00	Surabayagubeng - Kiaracondong	EKONOMI	BERHENTI
-    310	PASUNDAN	18.46.00	Kiaracondong - Surabayagubeng	EKONOMI	BERHENTI
+    307	KAHURIPAN	01.14.00 - 01.19.00	Blitar - Kiaracondong	EKONOMI	BERHENTI
+    308	KAHURIPAN	06.17.00 - 06.23.00	Kiaracondong - Blitar	EKONOMI	BERHENTI
+    309	PASUNDAN	09.43.00 - 09.48.00	Surabayagubeng - Kiaracondong	EKONOMI	BERHENTI
+    310	PASUNDAN	18.46.00 - 18.51.00	Kiaracondong - Surabayagubeng	EKONOMI	BERHENTI
     312	SRI TANJUNG	06.50.00	Lempuyangan - Surabayakota - Ketapang	EKONOMI	START
     311	SRI TANJUNG	19.26.00	Ketapang - Surabayakota - Lempuyangan	EKONOMI	TERMINUS
-    315	BENGAWAN	00.21.00	Purwosari - Pasarsenen	EKONOMI	BERHENTI
-    316	BENGAWAN	17.49.00	Pasarsenen - Purwosari	EKONOMI	BERHENTI
-    701	COMMUTER LINE YK	06.27.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    702	COMMUTER LINE YK	06.59.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    703	COMMUTER LINE YK	09.53.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    704	COMMUTER LINE YK	10.11.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    705	COMMUTER LINE YK	13.35.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    706	COMMUTER LINE YK	14.01.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    707	COMMUTER LINE YK	16.43.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    708	COMMUTER LINE YK	17.19.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    709	COMMUTER LINE YK	21.19.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    710F	COMMUTER LINE YK	21.36.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    711	COMMUTER LINE YK	07.28.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    712	COMMUTER LINE YK	07.58.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    713	COMMUTER LINE YK	11.59.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    714	COMMUTER LINE YK	12.18.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    715	COMMUTER LINE YK	15.17.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    716	COMMUTER LINE YK	15.39.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    717	COMMUTER LINE YK	18.26.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    718	COMMUTER LINE YK	19.12.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    720	COMMUTER LINE YK	04.59.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    721	COMMUTER LINE YK	08.21.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    722	COMMUTER LINE YK	08.43.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    723F	COMMUTER LINE YK	14.25.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    724F	COMMUTER LINE YK	14.54.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    725	COMMUTER LINE YK	17.44.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    726	COMMUTER LINE YK	18.01.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    727	COMMUTER LINE YK	22.35.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    728	COMMUTER LINE YK	22.59.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    730	COMMUTER LINE YK	06.04.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    731F	COMMUTER LINE YK	09.17.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    732F	COMMUTER LINE YK	09.38.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    733F	COMMUTER LINE YK	15.44.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    734F	COMMUTER LINE YK	16.18.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    735	COMMUTER LINE YK	19.53.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
-    736	COMMUTER LINE YK	20.37.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
-    343	PARCEL TENGAH	23.34.00	Malang - Kampungbandan	KA BARANG PARCEL	BERHENTI
-    344	PARCEL TENGAH	03.46.00	Kampungbandan - Malang	KA BARANG PARCEL	BERHENTI
-    347	PARCEL SELATAN	01.45.00	Surabayakota - Bandung	KA BARANG PARCEL	BERHENTI
-    348	PARCEL SELATAN	03.05.00	Bandung - Surabayakota	KA BARANG PARCEL	BERHENTI
+    315	BENGAWAN	00.21.00 - 00.26.00	Purwosari - Pasarsenen	EKONOMI	BERHENTI
+    316	BENGAWAN	17.49.00 - 17.57.00	Pasarsenen - Purwosari	EKONOMI	BERHENTI
+    701	COMMUTER LINE YK	06.27.00 - 06.29.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    702	COMMUTER LINE YK	06.59.00 - 07.00.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    703	COMMUTER LINE YK	09.53.00 - 09.54.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    704	COMMUTER LINE YK	10.11.00 - 10.12.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    705	COMMUTER LINE YK	13.35.00 - 13.38.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    706	COMMUTER LINE YK	14.01.00 - 14.02.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    707	COMMUTER LINE YK	16.43.00 - 16.45.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    708	COMMUTER LINE YK	17.19.00 - 17.20.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    709	COMMUTER LINE YK	21.19.00 - 21.20.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    710F	COMMUTER LINE YK	21.36.00 - 21.41.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    711	COMMUTER LINE YK	07.28.00 - 07.29.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    712	COMMUTER LINE YK	07.58.00 - 07.59.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    713	COMMUTER LINE YK	11.59.00 - 12.00.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    714	COMMUTER LINE YK	12.18.00 - 12.19.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    715	COMMUTER LINE YK	15.17.00 - 15.18.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    716	COMMUTER LINE YK	15.39.00 - 15.40.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    717	COMMUTER LINE YK	18.26.00 - 18.29.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    718	COMMUTER LINE YK	19.12.00 - 19.13.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    720	COMMUTER LINE YK	04.59.00 - 05.00.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    721	COMMUTER LINE YK	08.21.00 - 08.22.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    722	COMMUTER LINE YK	08.43.00 - 08.44.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    723F	COMMUTER LINE YK	14.25.00 - 14.26.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    724F	COMMUTER LINE YK	14.54.00 - 14.55.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    725	COMMUTER LINE YK	17.44.00 - 17.45.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    726	COMMUTER LINE YK	18.01.00 - 18.06.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    727	COMMUTER LINE YK	22.35.00 - 23.36.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    728	COMMUTER LINE YK	22.59.00 - 23.00.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    730	COMMUTER LINE YK	06.04.00 - 06.05.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    731F	COMMUTER LINE YK	09.17.00 - 09.20.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    732F	COMMUTER LINE YK	09.38.00 - 09.39.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    733F	COMMUTER LINE YK	15.44.00 - 15.45.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    734F	COMMUTER LINE YK	16.18.00 - 16.19.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    735	COMMUTER LINE YK	19.53.00 - 19.54.00	Palur - Yogyakarta	KRL (COMMUTER LINE)	BERHENTI
+    736	COMMUTER LINE YK	20.37.00 - 20.38.00	Yogyakarta - Palur	KRL (COMMUTER LINE)	BERHENTI
+    343	PARCEL TENGAH	23.34.00 - 00.13.00	Malang - Kampungbandan	KA BARANG PARCEL	BERHENTI
+    344	PARCEL TENGAH	03.46.00 - 04.12.00	Kampungbandan - Malang	KA BARANG PARCEL	BERHENTI
+    347	PARCEL SELATAN	01.45.00 - 02.15.00	Surabayakota - Bandung	KA BARANG PARCEL	BERHENTI
+    348	PARCEL SELATAN	03.05.00 - 03.27.00	Bandung - Surabayakota	KA BARANG PARCEL	BERHENTI
     2601	MAWALO TANKER	03.51.00	Madiun - Rewulu	KA BARANG KHUSUS (BBM)	LANGSUNG
     2602	MAWALO TANKER	11.05.00	Rewulu - Madiun	KA BARANG KHUSUS (BBM)	LANGSUNG
     2603	MAWALO TANKER	14.08.00	Madiun - Rewulu	KA BARANG KHUSUS (BBM)	LANGSUNG
     2604	MAWALO TANKER	21.50.00	Rewulu - Madiun	KA BARANG KHUSUS (BBM)	LANGSUNG
-    2712	BUNGTALUN SERVICE	07.07.00	Karangtalun - Solobalapan - Brumbung	KA BARANG KHUSUS (SEMEN)	BERHENTI
-    2711	BUNGTALUN SERVICE	02.20.00	Brumbung - Solobalapan - Karangtalun	KA BARANG KHUSUS (SEMEN)	BERHENTI
-    2715	KARSOLO SERVICE	19.17.00	Solobalapan - Karangtalun	KA BARANG KHUSUS (SEMEN)	BERHENTI
-    2716	KARSOLO SERVICE	12.09.00	Karangtalun - Solobalapan	KA BARANG KHUSUS (SEMEN)	BERHENTI
+    2712	BUNGTALUN SERVICE	07.07.00 - 08.14.00	Karangtalun - Solobalapan - Brumbung	KA BARANG KHUSUS (SEMEN)	BERHENTI
+    2711	BUNGTALUN SERVICE	02.20.00 - 03.10.00	Brumbung - Solobalapan - Karangtalun	KA BARANG KHUSUS (SEMEN)	BERHENTI
+    2715	KARSOLO SERVICE	19.17.00 - 19.43.00	Solobalapan - Karangtalun	KA BARANG KHUSUS (SEMEN)	BERHENTI
+    2716	KARSOLO SERVICE	12.09.00 - 13.20.00	Karangtalun - Solobalapan	KA BARANG KHUSUS (SEMEN)	BERHENTI
     2721	KALEM SERVICE	03.40.00	Lempuyangan - Karangtalun	KA BARANG KHUSUS (SEMEN)	START
     2722	KALEM SERVICE	19.38.00	Karangtalun - Lempuyangan	KA BARANG KHUSUS (SEMEN)	TERMINUS
     2750F	CILACE TRANS	04.44.00	Cilacap - Ceper	KA BARANG KHUSUS (PUPUK)	LANGSUNG
@@ -3837,7 +3837,27 @@ const DAOP6_NETWORK_NODES = [
 ];
 
 /* ==========================================================================
-   PARSER EXCEL -> OBJEK JAVASCRIPT
+   HELPER KONVERSI WAKTU (HH.MM.SS / HH:MM:SS -> DETIK)
+   ========================================================================== */
+function parseTimeStringToSeconds(timeStr) {
+    const clean = timeStr.trim().replace(/\./g, ':');
+    const parts = clean.split(':').map(Number);
+    const h = parts[0] || 0;
+    const m = parts[1] || 0;
+    const s = parts[2] || 0;
+    const formatted = [
+        String(h).padStart(2, '0'),
+        String(m).padStart(2, '0'),
+        String(s).padStart(2, '0')
+    ].join(':');
+    return {
+        seconds: (h * 3600) + (m * 60) + s,
+        formatted
+    };
+}
+
+/* ==========================================================================
+   PARSER EXCEL -> OBJEK JAVASCRIPT (MENDUKUNG 1 JAM ATAU RENTANG JAM)
    ========================================================================== */
 function parseStationRawData(rawText) {
     if (!rawText || !rawText.trim()) return [];
@@ -3847,8 +3867,7 @@ function parseStationRawData(rawText) {
 
     lines.forEach(line => {
         const trimmed = line.trim();
-        if (!trimmed) return;
-        if (/^no\.?\s*ka/i.test(trimmed)) return;
+        if (!trimmed || /^no\.?\s*ka/i.test(trimmed)) return;
 
         let cols = trimmed.split('\t').map(c => c.trim());
         if (cols.length < 5) {
@@ -3858,7 +3877,7 @@ function parseStationRawData(rawText) {
         if (cols.length >= 5) {
             const noKa = cols[0];
             const namaKa = cols[1];
-            const rawTime = cols[2].replace(/\./g, ':');
+            const rawTimeRange = cols[2]; // Bisa "00.07.00" atau "00.07.00 - 00.12.00"
 
             let relasi = '—';
             let kelas = '';
@@ -3873,17 +3892,23 @@ function parseStationRawData(rawText) {
                 ketRaw = cols[4].toUpperCase();
             }
 
-            const timeParts = rawTime.split(':').map(Number);
-            const hours = timeParts[0] || 0;
-            const minutes = timeParts[1] || 0;
-            const seconds = timeParts[2] || 0;
-            const totalSeconds = (hours * 3600) + (minutes * 60) + seconds;
+            // Cek apakah format rentang jam (Datang - Berangkat) atau jam tunggal
+            const timeSegments = rawTimeRange.split(/\s*-\s*/);
+            const arriveObj = parseTimeStringToSeconds(timeSegments[0]);
+            const hasExactRange = timeSegments.length > 1 && timeSegments[1].trim() !== '';
+            const departObj = hasExactRange ? parseTimeStringToSeconds(timeSegments[1]) : null;
 
-            const formattedTime = [
-                String(hours).padStart(2, '0'),
-                String(minutes).padStart(2, '0'),
-                String(seconds).padStart(2, '0')
-            ].join(':');
+            // Hitung durasi berhenti dalam detik (antisipasi lintas tengah malam mis. 23.58 - 00.03)
+            let exactDwellSeconds = null;
+            if (departObj) {
+                exactDwellSeconds = departObj.seconds - arriveObj.seconds;
+                if (exactDwellSeconds < 0) exactDwellSeconds += 86400;
+            }
+
+            // Tampilan waktu di tabel & kartu (mis. "00:07:00 - 00:12:00" atau "00:07:00")
+            const displayTime = departObj
+                ? `${arriveObj.formatted} – ${departObj.formatted}`
+                : arriveObj.formatted;
 
             let statusKey = 'BERHENTI';
             let statusLabel = 'BERHENTI';
@@ -3904,8 +3929,10 @@ function parseStationRawData(rawText) {
             parsedList.push({
                 noKa,
                 namaKa,
-                time: formattedTime,
-                totalSeconds,
+                time: displayTime,
+                totalSeconds: arriveObj.seconds,
+                departSeconds: departObj ? departObj.seconds : null,
+                exactDwellSeconds,
                 relasi,
                 kelas,
                 statusKey,
@@ -4463,6 +4490,51 @@ if (btnTriggerHorn) btnTriggerHorn.addEventListener('click', playTrainHorn);
 if (interactiveTrain) interactiveTrain.addEventListener('click', playTrainHorn);
 
 /* ==========================================================================
+   SIMULASI PERSINYALAN BLOK OTOMATIS (HIJAU -> MERAH -> HIJAU)
+   ========================================================================== */
+function initRailwayBlockSignal() {
+    const trainEl = document.getElementById('interactive-train');
+    const signalHeadEl = document.querySelector('.rail-signal');
+    const sigRed = document.getElementById('sig-red');
+    const sigGreen = document.getElementById('sig-green');
+
+    if (!trainEl || !signalHeadEl || !sigRed || !sigGreen) return;
+
+    let isSignalRed = false;
+
+    function updateSignalAspect() {
+        // Hanya hitung saat halaman Home aktif agar hemat performa
+        if (activePageId === 'home') {
+            const trainRect = trainEl.getBoundingClientRect();
+            const signalRect = signalHeadEl.getBoundingClientRect();
+
+            // Posisi x tiang sinyal (titik tengah sinyal)
+            const signalCenterX = signalRect.left + (signalRect.width / 2);
+
+            // Kondisi 1: Lokomotif (ujung kanan rangkaian) sudah melewati sinyal -> ubah ke MERAH
+            // Kondisi 2: Kereta kembali masuk dari sisi kiri (trainRect.right < signalCenterX) -> ubah ke HIJAU
+            const hasPassedSignal = trainRect.right > signalCenterX;
+
+            if (hasPassedSignal && !isSignalRed) {
+                isSignalRed = true;
+                sigGreen.classList.remove('active');
+                sigRed.classList.add('active');
+            } else if (!hasPassedSignal && isSignalRed) {
+                isSignalRed = false;
+                sigRed.classList.remove('active');
+                sigGreen.classList.add('active');
+            }
+        }
+
+        requestAnimationFrame(updateSignalAspect);
+    }
+
+    requestAnimationFrame(updateSignalAspect);
+}
+
+initRailwayBlockSignal();
+
+/* ==========================================================================
    LOGIKA ARAH PERJALANAN KA (LINTAS UTAMA BARAT-TIMUR VS CABANG UTARA GUNDIH)
    ========================================================================== */
 const NORTH_BRANCH_STATIONS = ['KADIPIRO', 'KALIOSO', 'SALEM', 'SUMBERLAWANG', 'GOPRAK'];
@@ -4506,88 +4578,74 @@ function getTrainPresenceConfig(train) {
     const kelasUpper = (train.kelas || '').toUpperCase();
     const namaUpper = (train.namaKa || '').toUpperCase();
 
-    if (status === 'LANGSUNG') {
-        return {
-            preActiveSeconds: 0,
-            totalActiveSeconds: 60,
-            phase: 'PASSING',
-            badgeText: (elapsed) => `Melintas Ls • ${Math.max(1, 60 - elapsed)} dtk`,
-            zoneClass: 'is-passing'
-        };
-    }
-
-    if (status === 'START') {
-        const preBoardSec = 600;
-        return {
-            preActiveSeconds: preBoardSec,
-            totalActiveSeconds: 0,
-            phase: 'START_BOARDING',
-            badgeText: (elapsed) => {
-                const remToDepart = Math.max(0, -elapsed);
-                const m = Math.floor(remToDepart / 60);
-                const s = remToDepart % 60;
-                return m > 0 ? `Standby Start • berangkat ${m}m ${s}d` : `Siap Berangkat • ${s}d`;
-            },
-            zoneClass: 'is-start'
-        };
-    }
-
-    if (status === 'BERHENTI') {
-        const isArgo = kelasUpper.includes('ARGO');
-        const dwellSec = isArgo ? 180 : 300;
-        return {
-            preActiveSeconds: 0,
-            totalActiveSeconds: dwellSec,
-            phase: 'PLATFORM',
-            badgeText: (elapsed) => {
-                const rem = Math.max(0, dwellSec - elapsed);
-                const m = Math.floor(rem / 60);
-                const s = rem % 60;
-                const tag = isArgo ? 'Stop 3 mnt' : 'Stop 5 mnt';
-                return m > 0 ? `${tag} • sisa ${m}m ${s}d` : `Siap berangkat • ${s}d`;
-            },
-            zoneClass: 'is-platform'
-        };
-    }
-
     const isCommuterOrAirport = kelasUpper.includes('KRL') ||
                                 kelasUpper.includes('BANDARA') ||
                                 kelasUpper.includes('KRD') ||
                                 namaUpper.includes('COMMUTER') ||
                                 namaUpper.includes('PRAMEKS');
 
-    if (isCommuterOrAirport) {
-        const dwellSec = 480;
+    if (status === 'LANGSUNG') {
         return {
             preActiveSeconds: 0,
-            totalActiveSeconds: dwellSec,
-            phase: 'PLATFORM',
+            totalActiveSeconds: 60,
+            phase: 'PASSING',
+            badgeText: () => `Estimasi Melintas Ls`,
+            zoneClass: 'is-passing'
+        };
+    }
+
+    if (status === 'START') {
+        return {
+            preActiveSeconds: 600,
+            totalActiveSeconds: 0,
+            phase: 'START_BOARDING',
             badgeText: (elapsed) => {
-                const rem = Math.max(0, dwellSec - elapsed);
-                const m = Math.floor(rem / 60);
-                return `Terminus Peron • ±${m} mnt`;
+                const remToDepart = Math.max(0, -elapsed);
+                const m = Math.ceil(remToDepart / 60);
+                return `Persiapan Berangkat (±${m} mnt)`;
             },
+            zoneClass: 'is-start'
+        };
+    }
+
+    if (status === 'BERHENTI') {
+        // Jika punya data persis dari PDF GAPEKA (Datang - Berangkat)
+        if (train.exactDwellSeconds && train.exactDwellSeconds > 0) {
+            const totalStopMins = Math.round(train.exactDwellSeconds / 60);
+            return {
+                preActiveSeconds: 0,
+                totalActiveSeconds: train.exactDwellSeconds,
+                phase: 'PLATFORM',
+                badgeText: (elapsed) => {
+                    const rem = Math.max(0, train.exactDwellSeconds - elapsed);
+                    const m = Math.floor(rem / 60);
+                    const s = rem % 60;
+                    return m > 0
+                        ? `Stop ${totalStopMins} mnt • sisa ${m}m ${s}d`
+                        : `Siap berangkat • ${s}d`;
+                },
+                zoneClass: 'is-platform'
+            };
+        }
+
+        // Fallback jika baris jadwal masih hanya memiliki 1 jam saja
+        const windowSec = isCommuterOrAirport ? 60 : 120;
+        return {
+            preActiveSeconds: 0,
+            totalActiveSeconds: windowSec,
+            phase: 'PLATFORM',
+            badgeText: () => isCommuterOrAirport ? `Singgah Singkat` : `Dalam Jadwal Peron`,
             zoneClass: 'is-platform'
         };
     }
 
-    const platformEndSec = 600;
-    const depoEndSec = 1500;
-
+    // Status TERMINUS
+    const windowSec = isCommuterOrAirport ? 300 : 600;
     return {
         preActiveSeconds: 0,
-        totalActiveSeconds: depoEndSec,
-        phase: 'TERMINUS_DYNAMIC',
-        isInDepo: (elapsed) => elapsed > platformEndSec,
-        badgeText: (elapsed) => {
-            if (elapsed <= platformEndSec) {
-                const rem = platformEndSec - elapsed;
-                const m = Math.floor(rem / 60);
-                return `Di Peron Terminus • ±${m} mnt`;
-            }
-            const depoMins = Math.floor(elapsed / 60);
-            return `Stabling / Depo KA (${depoMins} mnt)`;
-        },
+        totalActiveSeconds: windowSec,
+        phase: 'TERMINUS',
+        badgeText: () => `Tiba di Stasiun Akhir`,
         zoneClass: 'is-terminus'
     };
 }
